@@ -2,360 +2,360 @@
 "
     Test that invalid password shows error message.
     Verifies that login fails with incorrect password.
-    ","5924","test_invalid_password[firefox]","tests","2027-01-01","passed","2027-01-01","","test_login","",""
-"
-    Test that user can add product to cart from product detail page.
-    Verifies that add to cart button works on detail page.
-    ","1689","test_add_product_from_detail_page[firefox]","tests","2027-01-01","passed","2027-01-01","","test_inventory","",""
-"
-    Test that user can remove all items from cart.
-    Verifies that cart becomes empty after removing multiple items.
-    ","1024","test_remove_all_items[chromium]","tests","2027-01-01","failed","2027-01-01","","test_cart","",""
-"
-    Test that user can add product to cart from product detail page.
-    Verifies that add to cart button works on detail page.
-    ","989","test_add_product_from_detail_page[chromium]","tests","2027-01-01","broken","2027-01-01","","test_inventory","",""
-"
-    Test that user can remove all items from cart.
-    Verifies that cart becomes empty after removing multiple items.
-    ","1958","test_remove_all_items[webkit]","tests","2027-01-01","passed","2027-01-01","","test_cart","",""
-"
-    Test complete end-to-end checkout flow.
-    Verifies full journey: login → add items → checkout → confirmation.
-    ","1018","test_complete_checkout_flow[chromium]","tests","2027-01-01","failed","2027-01-01","","test_checkout","",""
-"
-    Test that inventory page loads with all 6 products visible.
-    Verifies that product list is displayed after login.
-    ","1073","test_inventory_page_loads[webkit]","tests","2027-01-01","passed","2027-01-01","","test_inventory","",""
-"
-    Test that products can be sorted by price low to high.
-    Verifies that prices are in ascending order.
-    ","1104","test_sort_by_price_low_high[chromium]","tests","2027-01-01","passed","2027-01-01","","test_inventory","",""
-"
-    Test that user can logout and return to login page.
-    Verifies that logout functionality works correctly.
-    ","1914","test_logout[webkit]","tests","2027-01-01","passed","2027-01-01","","test_login","",""
-"
-    Test that products can be sorted Z-A by name.
-    Verifies that products are in reverse alphabetical order.
-    ","1118","test_sort_products_za[chromium]","tests","2027-01-01","passed","2027-01-01","","test_inventory","",""
-"
-    Test that both empty fields show error message.
-    Verifies validation when username and password are both empty.
-    ","935","test_both_fields_empty[firefox]","tests","2027-01-01","passed","2027-01-01","","test_login","",""
+    ","5915","test_invalid_password[firefox]","tests","2027-01-02","passed","2027-01-02","","test_login","",""
 "
     Test that missing zip code shows validation error.
     Verifies form validation for required zip code field.
-    ","1404","test_missing_zip_code[firefox]","tests","2027-01-01","passed","2027-01-01","","test_checkout","",""
+    ","1647","test_missing_zip_code[webkit]","tests","2027-01-02","passed","2027-01-02","","test_checkout","",""
 "
-    Test that user can continue shopping from cart page.
-    Verifies that continue shopping button returns to inventory.
-    ","1103","test_continue_shopping[webkit]","tests","2027-01-01","passed","2027-01-01","","test_cart","",""
-"
-    Test that invalid username shows error message.
-    Verifies that login fails with non-existent username.
-    ","6033","test_invalid_username[chromium]","tests","2027-01-01","passed","2027-01-01","","test_login","",""
-"
-    Test checkout behavior when cart is empty.
-    Verifies that user cannot proceed to checkout with empty cart.
-    ","1105","test_checkout_without_items[chromium]","tests","2027-01-01","passed","2027-01-01","","test_checkout","",""
-"
-    Test that user can add a single item to cart.
-    Verifies that cart count increments to 1.
-    ","1010","test_add_single_item_to_cart[chromium]","tests","2027-01-01","failed","2027-01-01","","test_cart","",""
-"
-    Test that user can navigate away from checkout and cart persists.
-    Verifies that canceling checkout doesn't lose cart items.
-    ","2257","test_checkout_cancel[webkit]","tests","2027-01-01","passed","2027-01-01","","test_checkout","",""
-"
-    Test that cart items persist after navigating away and back.
-    Verifies that cart data is maintained across page navigation.
-    ","1108","test_cart_persists_after_navigation[webkit]","tests","2027-01-01","passed","2027-01-01","","test_cart","",""
-"
-    Test that user can navigate away from checkout and cart persists.
-    Verifies that canceling checkout doesn't lose cart items.
-    ","1069","test_checkout_cancel[chromium]","tests","2027-01-01","failed","2027-01-01","","test_checkout","",""
-"
-    Test that user can add product to cart from product detail page.
-    Verifies that add to cart button works on detail page.
-    ","1661","test_add_product_from_detail_page[webkit]","tests","2027-01-01","passed","2027-01-01","","test_inventory","",""
+    Test that missing last name shows validation error.
+    Verifies form validation for required last name field.
+    ","1629","test_missing_last_name[webkit]","tests","2027-01-02","passed","2027-01-02","","test_checkout","",""
 "
     Test that invalid password shows error message.
     Verifies that login fails with incorrect password.
-    ","5856","test_invalid_password[webkit]","tests","2027-01-01","passed","2027-01-01","","test_login","",""
-"
-    Test that products can be sorted A-Z by name.
-    Verifies that products are in alphabetical order.
-    ","1100","test_sort_products_az[firefox]","tests","2027-01-01","passed","2027-01-01","","test_inventory","",""
-"
-    Test that products can be sorted by price high to low.
-    Verifies that prices are in descending order.
-    ","1071","test_sort_by_price_high_low[firefox]","tests","2027-01-01","passed","2027-01-01","","test_inventory","",""
-"
-    Test that user can remove items from cart.
-    Verifies that cart is empty after removing all items.
-    ","1723","test_remove_item_from_cart[firefox]","tests","2027-01-01","passed","2027-01-01","","test_cart","",""
-"
-    Test that cart items persist after navigating away and back.
-    Verifies that cart data is maintained across page navigation.
-    ","1492","test_cart_persists_after_navigation[firefox]","tests","2027-01-01","passed","2027-01-01","","test_cart","",""
-"
-    Test that order total is correctly calculated.
-    Verifies that total = subtotal + tax.
-    ","1466","test_verify_order_total[firefox]","tests","2027-01-01","passed","2027-01-01","","test_checkout","",""
-"
-    Test that user can navigate away from checkout and cart persists.
-    Verifies that canceling checkout doesn't lose cart items.
-    ","2518","test_checkout_cancel[firefox]","tests","2027-01-01","passed","2027-01-01","","test_checkout","",""
-"
-    Test that cart items persist after navigating away and back.
-    Verifies that cart data is maintained across page navigation.
-    ","999","test_cart_persists_after_navigation[chromium]","tests","2027-01-01","broken","2027-01-01","","test_cart","",""
-"
-    Test that user can add a single item to cart.
-    Verifies that cart count increments to 1.
-    ","1322","test_add_single_item_to_cart[webkit]","tests","2027-01-01","passed","2027-01-01","","test_cart","",""
+    ","6042","test_invalid_password[chromium]","tests","2027-01-02","passed","2027-01-02","","test_login","",""
 "
     Test that user can remove all items from cart.
     Verifies that cart becomes empty after removing multiple items.
-    ","2100","test_remove_all_items[firefox]","tests","2027-01-01","passed","2027-01-01","","test_cart","",""
+    ","965","test_remove_all_items[chromium]","tests","2027-01-02","failed","2027-01-02","","test_cart","",""
+"
+    Test complete end-to-end checkout flow.
+    Verifies full journey: login → add items → checkout → confirmation.
+    ","1508","test_complete_checkout_flow[firefox]","tests","2027-01-02","passed","2027-01-02","","test_checkout","",""
+"
+    Test that products can be sorted by price low to high.
+    Verifies that prices are in ascending order.
+    ","1462","test_sort_by_price_low_high[webkit]","tests","2027-01-02","passed","2027-01-02","","test_inventory","",""
 "
     Test that empty username field shows error message.
     Verifies validation for empty username input.
-    ","895","test_empty_username[webkit]","tests","2027-01-01","passed","2027-01-01","","test_login","",""
+    ","1318","test_empty_username[webkit]","tests","2027-01-02","passed","2027-01-02","","test_login","",""
 "
-    Test that invalid username shows error message.
-    Verifies that login fails with non-existent username.
-    ","5858","test_invalid_username[webkit]","tests","2027-01-01","passed","2027-01-01","","test_login","",""
+    Test that clicking on a product navigates to product detail page.
+    Verifies that product detail page loads with correct product information.
+    ","1471","test_product_detail_page[webkit]","tests","2027-01-02","passed","2027-01-02","","test_inventory","",""
 "
-    Test that products can be sorted Z-A by name.
-    Verifies that products are in reverse alphabetical order.
-    ","981","test_sort_products_za[webkit]","tests","2027-01-01","passed","2027-01-01","","test_inventory","",""
+    Test that user can remove all items from cart.
+    Verifies that cart becomes empty after removing multiple items.
+    ","1986","test_remove_all_items[firefox]","tests","2027-01-02","passed","2027-01-02","","test_cart","",""
 "
-    Test that user can add multiple items to cart.
-    Verifies that cart count increments correctly with each addition.
-    ","1028","test_add_multiple_items_to_cart[chromium]","tests","2027-01-01","failed","2027-01-01","","test_cart","",""
+    Test that cart items persist after navigating away and back.
+    Verifies that cart data is maintained across page navigation.
+    ","1242","test_cart_persists_after_navigation[firefox]","tests","2027-01-02","passed","2027-01-02","","test_cart","",""
 "
-    Test that missing last name shows validation error.
-    Verifies form validation for required last name field.
-    ","1407","test_missing_last_name[firefox]","tests","2027-01-01","passed","2027-01-01","","test_checkout","",""
-"
-    Test that missing zip code shows validation error.
-    Verifies form validation for required zip code field.
-    ","1312","test_missing_zip_code[chromium]","tests","2027-01-01","passed","2027-01-01","","test_checkout","",""
-"
-    Test that user can add a single item to cart.
-    Verifies that cart count increments to 1.
-    ","1556","test_add_single_item_to_cart[firefox]","tests","2027-01-01","passed","2027-01-01","","test_cart","",""
-"
-    Test that inventory page loads with all 6 products visible.
-    Verifies that product list is displayed after login.
-    ","1037","test_inventory_page_loads[firefox]","tests","2027-01-01","passed","2027-01-01","","test_inventory","",""
-"
-    Test that cart badge updates with each item addition.
-    Verifies that badge count is accurate.
-    ","1292","test_cart_badge_updates[firefox]","tests","2027-01-01","passed","2027-01-01","","test_cart","",""
-"
-    Test that invalid username shows error message.
-    Verifies that login fails with non-existent username.
-    ","5952","test_invalid_username[firefox]","tests","2027-01-01","passed","2027-01-01","","test_login","",""
+    Test that user can navigate away from checkout and cart persists.
+    Verifies that canceling checkout doesn't lose cart items.
+    ","2840","test_checkout_cancel[webkit]","tests","2027-01-02","passed","2027-01-02","","test_checkout","",""
 "
     Test that empty password field shows error message.
     Verifies validation for empty password input.
-    ","873","test_empty_password[webkit]","tests","2027-01-01","passed","2027-01-01","","test_login","",""
+    ","1009","test_empty_password[chromium]","tests","2027-01-02","passed","2027-01-02","","test_login","",""
+"
+    Test that products can be sorted by price high to low.
+    Verifies that prices are in descending order.
+    ","1028","test_sort_by_price_high_low[firefox]","tests","2027-01-02","passed","2027-01-02","","test_inventory","",""
+"
+    Test that a standard user can successfully login.
+    Verifies that the inventory page loads after login.
+    ","1014","test_valid_login_standard_user[chromium]","tests","2027-01-02","passed","2027-01-02","","test_login","",""
+"
+    Test that user can add product to cart from product detail page.
+    Verifies that add to cart button works on detail page.
+    ","1666","test_add_product_from_detail_page[firefox]","tests","2027-01-02","passed","2027-01-02","","test_inventory","",""
+"
+    Test that missing zip code shows validation error.
+    Verifies form validation for required zip code field.
+    ","1244","test_missing_zip_code[chromium]","tests","2027-01-02","passed","2027-01-02","","test_checkout","",""
+"
+    Test that user can add multiple items to cart.
+    Verifies that cart count increments correctly with each addition.
+    ","1204","test_add_multiple_items_to_cart[firefox]","tests","2027-01-02","passed","2027-01-02","","test_cart","",""
+"
+    Test that user can continue shopping from cart page.
+    Verifies that continue shopping button returns to inventory.
+    ","1586","test_continue_shopping[webkit]","tests","2027-01-02","passed","2027-01-02","","test_cart","",""
+"
+    Test that cart items persist after navigating away and back.
+    Verifies that cart data is maintained across page navigation.
+    ","1036","test_cart_persists_after_navigation[chromium]","tests","2027-01-02","broken","2027-01-02","","test_cart","",""
+"
+    Test that cart items persist after navigating away and back.
+    Verifies that cart data is maintained across page navigation.
+    ","1535","test_cart_persists_after_navigation[webkit]","tests","2027-01-02","passed","2027-01-02","","test_cart","",""
+"
+    Test that invalid username shows error message.
+    Verifies that login fails with non-existent username.
+    ","6304","test_invalid_username[webkit]","tests","2027-01-02","passed","2027-01-02","","test_login","",""
+"
+    Test that user can add multiple items to cart.
+    Verifies that cart count increments correctly with each addition.
+    ","1008","test_add_multiple_items_to_cart[chromium]","tests","2027-01-02","failed","2027-01-02","","test_cart","",""
+"
+    Test checkout behavior when cart is empty.
+    Verifies that user cannot proceed to checkout with empty cart.
+    ","1369","test_checkout_without_items[webkit]","tests","2027-01-02","passed","2027-01-02","","test_checkout","",""
+"
+    Test that products can be sorted by price low to high.
+    Verifies that prices are in ascending order.
+    ","1060","test_sort_by_price_low_high[firefox]","tests","2027-01-02","passed","2027-01-02","","test_inventory","",""
+"
+    Test that order total is correctly calculated.
+    Verifies that total = subtotal + tax.
+    ","1236","test_verify_order_total[chromium]","tests","2027-01-02","failed","2027-01-02","","test_checkout","",""
+"
+    Test that user can add product to cart from product detail page.
+    Verifies that add to cart button works on detail page.
+    ","1022","test_add_product_from_detail_page[chromium]","tests","2027-01-02","broken","2027-01-02","","test_inventory","",""
+"
+    Test that user can logout and return to login page.
+    Verifies that logout functionality works correctly.
+    ","1987","test_logout[chromium]","tests","2027-01-02","failed","2027-01-02","","test_login","",""
+"
+    Test that cart displays correct item details (name and price).
+    Verifies that item information is accurate in the cart.
+    ","1176","test_cart_item_details[firefox]","tests","2027-01-02","passed","2027-01-02","","test_cart","",""
+"
+    Test that invalid username shows error message.
+    Verifies that login fails with non-existent username.
+    ","6062","test_invalid_username[chromium]","tests","2027-01-02","passed","2027-01-02","","test_login","",""
 "
     Test that invalid password shows error message.
     Verifies that login fails with incorrect password.
-    ","6035","test_invalid_password[chromium]","tests","2027-01-01","passed","2027-01-01","","test_login","",""
+    ","6354","test_invalid_password[webkit]","tests","2027-01-02","passed","2027-01-02","","test_login","",""
 "
-    Test that cart badge updates with each item addition.
-    Verifies that badge count is accurate.
-    ","887","test_cart_badge_updates[webkit]","tests","2027-01-01","failed","2027-01-01","","test_cart","",""
+    Test that products can be sorted A-Z by name.
+    Verifies that products are in alphabetical order.
+    ","1237","test_sort_products_az[chromium]","tests","2027-01-02","passed","2027-01-02","","test_inventory","",""
+"
+    Test that user can add product to cart from product detail page.
+    Verifies that add to cart button works on detail page.
+    ","1995","test_add_product_from_detail_page[webkit]","tests","2027-01-02","passed","2027-01-02","","test_inventory","",""
 "
     Test that products can be sorted Z-A by name.
     Verifies that products are in reverse alphabetical order.
-    ","1092","test_sort_products_za[firefox]","tests","2027-01-01","passed","2027-01-01","","test_inventory","",""
+    ","1393","test_sort_products_za[webkit]","tests","2027-01-02","passed","2027-01-02","","test_inventory","",""
 "
     Test that order total is correctly calculated.
     Verifies that total = subtotal + tax.
-    ","1257","test_verify_order_total[chromium]","tests","2027-01-01","failed","2027-01-01","","test_checkout","",""
-"
-    Test that a locked out user cannot login and sees appropriate error message.
-    Verifies error handling for locked user accounts.
-    ","6038","test_locked_out_user[chromium]","tests","2027-01-01","passed","2027-01-01","","test_login","",""
-"
-    Test that empty username field shows error message.
-    Verifies validation for empty username input.
-    ","1033","test_empty_username[chromium]","tests","2027-01-01","passed","2027-01-01","","test_login","",""
-"
-    Test that user can add multiple items to cart.
-    Verifies that cart count increments correctly with each addition.
-    ","1411","test_add_multiple_items_to_cart[firefox]","tests","2027-01-01","passed","2027-01-01","","test_cart","",""
-"
-    Test that empty password field shows error message.
-    Verifies validation for empty password input.
-    ","1030","test_empty_password[chromium]","tests","2027-01-01","passed","2027-01-01","","test_login","",""
-"
-    Test that missing first name shows validation error.
-    Verifies form validation for required first name field.
-    ","1278","test_missing_first_name[chromium]","tests","2027-01-01","passed","2027-01-01","","test_checkout","",""
-"
-    Test that products can be sorted A-Z by name.
-    Verifies that products are in alphabetical order.
-    ","1023","test_sort_products_az[webkit]","tests","2027-01-01","passed","2027-01-01","","test_inventory","",""
-"
-    Test checkout behavior when cart is empty.
-    Verifies that user cannot proceed to checkout with empty cart.
-    ","1035","test_checkout_without_items[webkit]","tests","2027-01-01","passed","2027-01-01","","test_checkout","",""
-"
-    Test that cart displays correct item details (name and price).
-    Verifies that item information is accurate in the cart.
-    ","1119","test_cart_item_details[webkit]","tests","2027-01-01","passed","2027-01-01","","test_cart","",""
-"
-    Test that both empty fields show error message.
-    Verifies validation when username and password are both empty.
-    ","847","test_both_fields_empty[webkit]","tests","2027-01-01","passed","2027-01-01","","test_login","",""
+    ","1559","test_verify_order_total[firefox]","tests","2027-01-02","passed","2027-01-02","","test_checkout","",""
 "
     Test that user can continue shopping from cart page.
     Verifies that continue shopping button returns to inventory.
-    ","1177","test_continue_shopping[chromium]","tests","2027-01-01","failed","2027-01-01","","test_cart","",""
-"
-    Test that missing first name shows validation error.
-    Verifies form validation for required first name field.
-    ","1325","test_missing_first_name[webkit]","tests","2027-01-01","passed","2027-01-01","","test_checkout","",""
-"
-    Test that clicking on a product navigates to product detail page.
-    Verifies that product detail page loads with correct product information.
-    ","1003","test_product_detail_page[webkit]","tests","2027-01-01","passed","2027-01-01","","test_inventory","",""
+    ","1327","test_continue_shopping[firefox]","tests","2027-01-02","passed","2027-01-02","","test_cart","",""
 "
     Test that a standard user can successfully login.
     Verifies that the inventory page loads after login.
-    ","994","test_valid_login_standard_user[firefox]","tests","2027-01-01","passed","2027-01-01","","test_login","",""
+    ","948","test_valid_login_standard_user[firefox]","tests","2027-01-02","passed","2027-01-02","","test_login","",""
 "
-    Test that cart displays correct item details (name and price).
-    Verifies that item information is accurate in the cart.
-    ","1096","test_cart_item_details[chromium]","tests","2027-01-01","failed","2027-01-01","","test_cart","",""
+    Test that products can be sorted by price low to high.
+    Verifies that prices are in ascending order.
+    ","1081","test_sort_by_price_low_high[chromium]","tests","2027-01-02","passed","2027-01-02","","test_inventory","",""
+"
+    Test that user can add a single item to cart.
+    Verifies that cart count increments to 1.
+    ","966","test_add_single_item_to_cart[chromium]","tests","2027-01-02","failed","2027-01-02","","test_cart","",""
+"
+    Test that a standard user can successfully login.
+    Verifies that the inventory page loads after login.
+    ","1314","test_valid_login_standard_user[webkit]","tests","2027-01-02","passed","2027-01-02","","test_login","",""
 "
     Test that a locked out user cannot login and sees appropriate error message.
     Verifies error handling for locked user accounts.
-    ","5987","test_locked_out_user[firefox]","tests","2027-01-01","passed","2027-01-01","","test_login","",""
-"
-    Test that products can be sorted A-Z by name.
-    Verifies that products are in alphabetical order.
-    ","1117","test_sort_products_az[chromium]","tests","2027-01-01","passed","2027-01-01","","test_inventory","",""
-"
-    Test complete end-to-end checkout flow.
-    Verifies full journey: login → add items → checkout → confirmation.
-    ","1092","test_complete_checkout_flow[webkit]","tests","2027-01-01","failed","2027-01-01","","test_checkout","",""
-"
-    Test that missing last name shows validation error.
-    Verifies form validation for required last name field.
-    ","1280","test_missing_last_name[chromium]","tests","2027-01-01","passed","2027-01-01","","test_checkout","",""
-"
-    Test that user can logout and return to login page.
-    Verifies that logout functionality works correctly.
-    ","2011","test_logout[firefox]","tests","2027-01-01","passed","2027-01-01","","test_login","",""
-"
-    Test complete end-to-end checkout flow.
-    Verifies full journey: login → add items → checkout → confirmation.
-    ","1598","test_complete_checkout_flow[firefox]","tests","2027-01-01","passed","2027-01-01","","test_checkout","",""
-"
-    Test that a standard user can successfully login.
-    Verifies that the inventory page loads after login.
-    ","1049","test_valid_login_standard_user[chromium]","tests","2027-01-01","passed","2027-01-01","","test_login","",""
-"
-    Test that order total is correctly calculated.
-    Verifies that total = subtotal + tax.
-    ","1382","test_verify_order_total[webkit]","tests","2027-01-01","passed","2027-01-01","","test_checkout","",""
-"
-    Test that products can be sorted by price high to low.
-    Verifies that prices are in descending order.
-    ","1111","test_sort_by_price_high_low[chromium]","tests","2027-01-01","passed","2027-01-01","","test_inventory","",""
-"
-    Test that user can remove items from cart.
-    Verifies that cart is empty after removing all items.
-    ","1019","test_remove_item_from_cart[chromium]","tests","2027-01-01","failed","2027-01-01","","test_cart","",""
-"
-    Test that cart displays correct item details (name and price).
-    Verifies that item information is accurate in the cart.
-    ","1165","test_cart_item_details[firefox]","tests","2027-01-01","passed","2027-01-01","","test_cart","",""
-"
-    Test that products can be sorted by price low to high.
-    Verifies that prices are in ascending order.
-    ","1051","test_sort_by_price_low_high[firefox]","tests","2027-01-01","passed","2027-01-01","","test_inventory","",""
-"
-    Test that user can continue shopping from cart page.
-    Verifies that continue shopping button returns to inventory.
-    ","1346","test_continue_shopping[firefox]","tests","2027-01-01","passed","2027-01-01","","test_cart","",""
-"
-    Test that a standard user can successfully login.
-    Verifies that the inventory page loads after login.
-    ","900","test_valid_login_standard_user[webkit]","tests","2027-01-01","passed","2027-01-01","","test_login","",""
-"
-    Test that user can add multiple items to cart.
-    Verifies that cart count increments correctly with each addition.
-    ","1139","test_add_multiple_items_to_cart[webkit]","tests","2027-01-01","failed","2027-01-01","","test_cart","",""
-"
-    Test that missing last name shows validation error.
-    Verifies form validation for required last name field.
-    ","1199","test_missing_last_name[webkit]","tests","2027-01-01","passed","2027-01-01","","test_checkout","",""
-"
-    Test that both empty fields show error message.
-    Verifies validation when username and password are both empty.
-    ","1012","test_both_fields_empty[chromium]","tests","2027-01-01","passed","2027-01-01","","test_login","",""
-"
-    Test that products can be sorted by price low to high.
-    Verifies that prices are in ascending order.
-    ","1032","test_sort_by_price_low_high[webkit]","tests","2027-01-01","passed","2027-01-01","","test_inventory","",""
+    ","5930","test_locked_out_user[firefox]","tests","2027-01-02","passed","2027-01-02","","test_login","",""
 "
     Test that cart badge updates with each item addition.
     Verifies that badge count is accurate.
-    ","996","test_cart_badge_updates[chromium]","tests","2027-01-01","failed","2027-01-01","","test_cart","",""
+    ","1667","test_cart_badge_updates[webkit]","tests","2027-01-02","passed","2027-01-02","","test_cart","",""
 "
-    Test that missing first name shows validation error.
-    Verifies form validation for required first name field.
-    ","1454","test_missing_first_name[firefox]","tests","2027-01-01","passed","2027-01-01","","test_checkout","",""
-"
-    Test that a locked out user cannot login and sees appropriate error message.
-    Verifies error handling for locked user accounts.
-    ","5865","test_locked_out_user[webkit]","tests","2027-01-01","passed","2027-01-01","","test_login","",""
-"
-    Test that empty username field shows error message.
-    Verifies validation for empty username input.
-    ","946","test_empty_username[firefox]","tests","2027-01-01","passed","2027-01-01","","test_login","",""
-"
-    Test that user can remove items from cart.
-    Verifies that cart is empty after removing all items.
-    ","1724","test_remove_item_from_cart[webkit]","tests","2027-01-01","passed","2027-01-01","","test_cart","",""
-"
-    Test that missing zip code shows validation error.
-    Verifies form validation for required zip code field.
-    ","1240","test_missing_zip_code[webkit]","tests","2027-01-01","passed","2027-01-01","","test_checkout","",""
-"
-    Test that user can logout and return to login page.
-    Verifies that logout functionality works correctly.
-    ","1969","test_logout[chromium]","tests","2027-01-01","failed","2027-01-01","","test_login","",""
+    Test that products can be sorted Z-A by name.
+    Verifies that products are in reverse alphabetical order.
+    ","1019","test_sort_products_za[firefox]","tests","2027-01-02","passed","2027-01-02","","test_inventory","",""
 "
     Test checkout behavior when cart is empty.
     Verifies that user cannot proceed to checkout with empty cart.
-    ","1060","test_checkout_without_items[firefox]","tests","2027-01-01","passed","2027-01-01","","test_checkout","",""
+    ","1009","test_checkout_without_items[firefox]","tests","2027-01-02","passed","2027-01-02","","test_checkout","",""
 "
-    Test that clicking on a product navigates to product detail page.
-    Verifies that product detail page loads with correct product information.
-    ","1079","test_product_detail_page[firefox]","tests","2027-01-01","passed","2027-01-01","","test_inventory","",""
+    Test that user can remove items from cart.
+    Verifies that cart is empty after removing all items.
+    ","992","test_remove_item_from_cart[chromium]","tests","2027-01-02","failed","2027-01-02","","test_cart","",""
+"
+    Test that products can be sorted A-Z by name.
+    Verifies that products are in alphabetical order.
+    ","1097","test_sort_products_az[firefox]","tests","2027-01-02","passed","2027-01-02","","test_inventory","",""
+"
+    Test that user can add a single item to cart.
+    Verifies that cart count increments to 1.
+    ","1466","test_add_single_item_to_cart[firefox]","tests","2027-01-02","passed","2027-01-02","","test_cart","",""
+"
+    Test that missing first name shows validation error.
+    Verifies form validation for required first name field.
+    ","1326","test_missing_first_name[firefox]","tests","2027-01-02","passed","2027-01-02","","test_checkout","",""
+"
+    Test that user can navigate away from checkout and cart persists.
+    Verifies that canceling checkout doesn't lose cart items.
+    ","1116","test_checkout_cancel[chromium]","tests","2027-01-02","failed","2027-01-02","","test_checkout","",""
+"
+    Test complete end-to-end checkout flow.
+    Verifies full journey: login → add items → checkout → confirmation.
+    ","1007","test_complete_checkout_flow[chromium]","tests","2027-01-02","failed","2027-01-02","","test_checkout","",""
 "
     Test that empty password field shows error message.
     Verifies validation for empty password input.
-    ","952","test_empty_password[firefox]","tests","2027-01-01","passed","2027-01-01","","test_login","",""
+    ","1360","test_empty_password[webkit]","tests","2027-01-02","passed","2027-01-02","","test_login","",""
 "
-    Test that inventory page loads with all 6 products visible.
-    Verifies that product list is displayed after login.
-    ","1143","test_inventory_page_loads[chromium]","tests","2027-01-01","failed","2027-01-01","","test_inventory","",""
+    Test that user can remove items from cart.
+    Verifies that cart is empty after removing all items.
+    ","2050","test_remove_item_from_cart[webkit]","tests","2027-01-02","passed","2027-01-02","","test_cart","",""
 "
     Test that products can be sorted by price high to low.
     Verifies that prices are in descending order.
-    ","985","test_sort_by_price_high_low[webkit]","tests","2027-01-01","passed","2027-01-01","","test_inventory","",""
+    ","1154","test_sort_by_price_high_low[chromium]","tests","2027-01-02","passed","2027-01-02","","test_inventory","",""
+"
+    Test that missing first name shows validation error.
+    Verifies form validation for required first name field.
+    ","1635","test_missing_first_name[webkit]","tests","2027-01-02","passed","2027-01-02","","test_checkout","",""
+"
+    Test that both empty fields show error message.
+    Verifies validation when username and password are both empty.
+    ","996","test_both_fields_empty[chromium]","tests","2027-01-02","passed","2027-01-02","","test_login","",""
+"
+    Test checkout behavior when cart is empty.
+    Verifies that user cannot proceed to checkout with empty cart.
+    ","1060","test_checkout_without_items[chromium]","tests","2027-01-02","passed","2027-01-02","","test_checkout","",""
+"
+    Test that cart displays correct item details (name and price).
+    Verifies that item information is accurate in the cart.
+    ","1544","test_cart_item_details[webkit]","tests","2027-01-02","passed","2027-01-02","","test_cart","",""
+"
+    Test that user can remove all items from cart.
+    Verifies that cart becomes empty after removing multiple items.
+    ","2391","test_remove_all_items[webkit]","tests","2027-01-02","passed","2027-01-02","","test_cart","",""
+"
+    Test that both empty fields show error message.
+    Verifies validation when username and password are both empty.
+    ","1266","test_both_fields_empty[webkit]","tests","2027-01-02","passed","2027-01-02","","test_login","",""
+"
+    Test that user can logout and return to login page.
+    Verifies that logout functionality works correctly.
+    ","2027","test_logout[firefox]","tests","2027-01-02","passed","2027-01-02","","test_login","",""
+"
+    Test that products can be sorted A-Z by name.
+    Verifies that products are in alphabetical order.
+    ","1437","test_sort_products_az[webkit]","tests","2027-01-02","passed","2027-01-02","","test_inventory","",""
+"
+    Test that empty username field shows error message.
+    Verifies validation for empty username input.
+    ","1032","test_empty_username[chromium]","tests","2027-01-02","passed","2027-01-02","","test_login","",""
+"
+    Test that invalid username shows error message.
+    Verifies that login fails with non-existent username.
+    ","5943","test_invalid_username[firefox]","tests","2027-01-02","passed","2027-01-02","","test_login","",""
+"
+    Test that empty password field shows error message.
+    Verifies validation for empty password input.
+    ","895","test_empty_password[firefox]","tests","2027-01-02","passed","2027-01-02","","test_login","",""
+"
+    Test that a locked out user cannot login and sees appropriate error message.
+    Verifies error handling for locked user accounts.
+    ","6316","test_locked_out_user[webkit]","tests","2027-01-02","passed","2027-01-02","","test_login","",""
+"
+    Test that user can navigate away from checkout and cart persists.
+    Verifies that canceling checkout doesn't lose cart items.
+    ","2564","test_checkout_cancel[firefox]","tests","2027-01-02","passed","2027-01-02","","test_checkout","",""
+"
+    Test that products can be sorted Z-A by name.
+    Verifies that products are in reverse alphabetical order.
+    ","1096","test_sort_products_za[chromium]","tests","2027-01-02","passed","2027-01-02","","test_inventory","",""
+"
+    Test that user can add a single item to cart.
+    Verifies that cart count increments to 1.
+    ","1859","test_add_single_item_to_cart[webkit]","tests","2027-01-02","passed","2027-01-02","","test_cart","",""
+"
+    Test that cart displays correct item details (name and price).
+    Verifies that item information is accurate in the cart.
+    ","1081","test_cart_item_details[chromium]","tests","2027-01-02","failed","2027-01-02","","test_cart","",""
 "
     Test that clicking on a product navigates to product detail page.
     Verifies that product detail page loads with correct product information.
-    ","1007","test_product_detail_page[chromium]","tests","2027-01-01","failed","2027-01-01","","test_inventory","",""
+    ","1095","test_product_detail_page[firefox]","tests","2027-01-02","passed","2027-01-02","","test_inventory","",""
+"
+    Test that order total is correctly calculated.
+    Verifies that total = subtotal + tax.
+    ","1648","test_verify_order_total[webkit]","tests","2027-01-02","passed","2027-01-02","","test_checkout","",""
+"
+    Test that missing first name shows validation error.
+    Verifies form validation for required first name field.
+    ","1257","test_missing_first_name[chromium]","tests","2027-01-02","passed","2027-01-02","","test_checkout","",""
+"
+    Test that both empty fields show error message.
+    Verifies validation when username and password are both empty.
+    ","904","test_both_fields_empty[firefox]","tests","2027-01-02","passed","2027-01-02","","test_login","",""
+"
+    Test that missing zip code shows validation error.
+    Verifies form validation for required zip code field.
+    ","1285","test_missing_zip_code[firefox]","tests","2027-01-02","passed","2027-01-02","","test_checkout","",""
+"
+    Test that user can logout and return to login page.
+    Verifies that logout functionality works correctly.
+    ","2350","test_logout[webkit]","tests","2027-01-02","passed","2027-01-02","","test_login","",""
+"
+    Test that user can add multiple items to cart.
+    Verifies that cart count increments correctly with each addition.
+    ","1929","test_add_multiple_items_to_cart[webkit]","tests","2027-01-02","passed","2027-01-02","","test_cart","",""
+"
+    Test that user can continue shopping from cart page.
+    Verifies that continue shopping button returns to inventory.
+    ","1178","test_continue_shopping[chromium]","tests","2027-01-02","failed","2027-01-02","","test_cart","",""
+"
+    Test that clicking on a product navigates to product detail page.
+    Verifies that product detail page loads with correct product information.
+    ","1011","test_product_detail_page[chromium]","tests","2027-01-02","failed","2027-01-02","","test_inventory","",""
+"
+    Test that user can remove items from cart.
+    Verifies that cart is empty after removing all items.
+    ","1709","test_remove_item_from_cart[firefox]","tests","2027-01-02","passed","2027-01-02","","test_cart","",""
+"
+    Test that empty username field shows error message.
+    Verifies validation for empty username input.
+    ","958","test_empty_username[firefox]","tests","2027-01-02","passed","2027-01-02","","test_login","",""
+"
+    Test that cart badge updates with each item addition.
+    Verifies that badge count is accurate.
+    ","1269","test_cart_badge_updates[firefox]","tests","2027-01-02","passed","2027-01-02","","test_cart","",""
+"
+    Test that missing last name shows validation error.
+    Verifies form validation for required last name field.
+    ","1211","test_missing_last_name[chromium]","tests","2027-01-02","passed","2027-01-02","","test_checkout","",""
+"
+    Test that inventory page loads with all 6 products visible.
+    Verifies that product list is displayed after login.
+    ","1477","test_inventory_page_loads[webkit]","tests","2027-01-02","passed","2027-01-02","","test_inventory","",""
+"
+    Test complete end-to-end checkout flow.
+    Verifies full journey: login → add items → checkout → confirmation.
+    ","1748","test_complete_checkout_flow[webkit]","tests","2027-01-02","passed","2027-01-02","","test_checkout","",""
+"
+    Test that missing last name shows validation error.
+    Verifies form validation for required last name field.
+    ","1308","test_missing_last_name[firefox]","tests","2027-01-02","passed","2027-01-02","","test_checkout","",""
+"
+    Test that products can be sorted by price high to low.
+    Verifies that prices are in descending order.
+    ","1429","test_sort_by_price_high_low[webkit]","tests","2027-01-02","passed","2027-01-02","","test_inventory","",""
+"
+    Test that inventory page loads with all 6 products visible.
+    Verifies that product list is displayed after login.
+    ","989","test_inventory_page_loads[firefox]","tests","2027-01-02","passed","2027-01-02","","test_inventory","",""
+"
+    Test that cart badge updates with each item addition.
+    Verifies that badge count is accurate.
+    ","1222","test_cart_badge_updates[chromium]","tests","2027-01-02","passed","2027-01-02","","test_cart","",""
+"
+    Test that a locked out user cannot login and sees appropriate error message.
+    Verifies error handling for locked user accounts.
+    ","6033","test_locked_out_user[chromium]","tests","2027-01-02","passed","2027-01-02","","test_login","",""
+"
+    Test that inventory page loads with all 6 products visible.
+    Verifies that product list is displayed after login.
+    ","1022","test_inventory_page_loads[chromium]","tests","2027-01-02","failed","2027-01-02","","test_inventory","",""
